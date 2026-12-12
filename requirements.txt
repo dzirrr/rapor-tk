@@ -1,0 +1,9 @@
+python-docx>=1.1,<2
+docxtpl>=0.19,<1
+Pillow>=10,<13
+Jinja2>=3.1,<4
+lxml>=5,<7
+Flask>=3.1,<4
+openpyxl>=3.1,<4
+waitress>=3,<4
+pypdf>=5,<8

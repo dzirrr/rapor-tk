@@ -1,0 +1,29 @@
+# Python / environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+.pytest_cache/
+# Private runtime data and school assets
+database/
+report_templates/
+output/
+backups/
+private/
+photos/
+hasil*/
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite*
+*.docx
+*.pdf
+*.zip
+*.log
+examples/*.json
+examples/*.png
+TEST_RESULTS_WINDOWS.txt
+private_release_cleanup.py
